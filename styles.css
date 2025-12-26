@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.contener{
+    max-width: 1134px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+}
+
+.logo_div{
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.hdr_text{
+    font-size: 18px;
+}
+
+.nav_list{
+    list-style: none;
+    display: flex;
+    font-size: 24px;
+    gap: 25px;
+}
+
+.nav_list li{
+    color: black;
+}
+
+.black{
+    width: 1110px;
+    height: 200px;
+    border-radius: 30px;
+    margin: 30px 0 30px 200px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.hdr_img{
+    width: 321px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card{
+    padding: 100px 25px 100px 90px;
+}
+
+.phone{
+    width: 151px;
+}
